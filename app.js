@@ -11,7 +11,7 @@ const PROJECTS = [
     stack: ["Swift 6", "SwiftUI", "AppKit", "Core Audio FFT", "Objective-C"],
     repoUrl: "https://github.com/Kryzentop/DynamicIsland",
     releaseUrl: "https://github.com/Kryzentop/DynamicIsland/releases/latest",
-    installCmd: "git clone https://github.com/Kryzentop/DynamicIsland.git && cd DynamicIsland && zsh build.sh",
+    installCmd: "brew install --cask --no-quarantine Kryzentop/tap/dynamic-island",
   },
   {
     name: "WhisperKey",
@@ -24,7 +24,7 @@ const PROJECTS = [
     stack: ["Swift 6", "Speech", "AVAudioEngine", "whisper.cpp", "Zero Cloud"],
     repoUrl: "https://github.com/Kryzentop/WhisperKey",
     releaseUrl: "https://github.com/Kryzentop/WhisperKey/releases/latest",
-    installCmd: "git clone https://github.com/Kryzentop/WhisperKey.git && cd WhisperKey && zsh build.sh --run",
+    installCmd: "brew install --cask --no-quarantine Kryzentop/tap/whisperkey",
   },
   {
     name: "AirBridge",
@@ -37,7 +37,7 @@ const PROJECTS = [
     stack: ["Swift 6", "Network.framework", "CoreImage QR", "Offline Web UI"],
     repoUrl: "https://github.com/Kryzentop/AirBridge",
     releaseUrl: "https://github.com/Kryzentop/AirBridge/releases/latest",
-    installCmd: "git clone https://github.com/Kryzentop/AirBridge.git && cd AirBridge && zsh build.sh",
+    installCmd: "brew install --cask --no-quarantine Kryzentop/tap/airbridge",
   },
   {
     name: "ClipSync",
@@ -50,7 +50,7 @@ const PROJECTS = [
     stack: ["Swift 6", "TypeScript", "Node.js", "AES-256-GCM", "Docker"],
     repoUrl: "https://github.com/Kryzentop/ClipSync",
     releaseUrl: "https://github.com/Kryzentop/ClipSync/releases/latest",
-    installCmd: "git clone https://github.com/Kryzentop/ClipSync.git && cd ClipSync && docker compose up -d",
+    installCmd: "brew install --cask --no-quarantine Kryzentop/tap/clipsync",
   },
   {
     name: "PulseWatch",
@@ -401,7 +401,14 @@ function runCommand(raw) {
   if (lower === "help") {
     appendTerminal(
       cmd,
-      "Commands: help, whoami, ls, stack, releases, island, theme, matrix, open <project>, clear"
+      "Commands: help, whoami, ls, brew, stack, releases, island, theme, matrix, open <project>, clear"
+    );
+    return;
+  }
+  if (lower === "brew") {
+    appendTerminal(
+      cmd,
+      "brew tap Kryzentop/tap\nbrew install --cask --no-quarantine dynamic-island whisperkey airbridge clipsync"
     );
     return;
   }
