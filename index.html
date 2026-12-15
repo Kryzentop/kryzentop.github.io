@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Edgar (Kryzentop) — Full-Stack &amp; Apple Platforms Developer</title>
+  <meta name="description" content="Portfolio of Edgar (Kryzentop) — building native macOS Swift 6 apps, zero-knowledge E2EE tools, Next.js full-stack apps, and local-first AI software." />
+  <meta property="og:title" content="Edgar (Kryzentop) — Full-Stack & Apple Platforms Developer" />
+  <meta property="og:description" content="Native macOS apps in Swift 6, TypeScript developer tools, Next.js monitoring, and local-first AI." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kryzentop.github.io" />
+  <meta property="og:image" content="https://kryzentop.github.io/assets/DynamicIsland-social-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1117' stroke='%2330363d' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='ui-monospace,Menlo,monospace' font-size='32' font-weight='800' fill='%2379c0ff'%3EK%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="Kryzentop home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>edgar<span class="muted">@</span>kryzentop</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#stack">Stack</a>
+        <a href="https://github.com/Kryzentop" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark or light theme" title="Toggle theme">
+          <span id="theme-icon">☀</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Shipping native macOS &amp; open-source developer tools</span>
+        </div>
+        <h1>
+          Building fast, native<br />
+          <span class="gradient-text">macOS, Web &amp; Local AI</span> tools.
+        </h1>
+        <p class="lead">
+          I'm <strong>Edgar</strong> (<code>@Kryzentop</code>) — a Full-Stack &amp; Apple Platforms developer crafting
+          lightweight Swift&nbsp;6 apps, end-to-end encrypted utilities, TypeScript CLIs, and self-hostable infrastructure.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore Projects ↓</a>
+          <a class="btn btn-secondary" href="https://github.com/Kryzentop/DynamicIsland/releases/latest" target="_blank" rel="noreferrer">
+            DynamicIsland v1.0.0
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/Kryzentop" target="_blank" rel="noreferrer">
+            github.com/Kryzentop ↗
+          </a>
+        </div>
+
+        <div class="telemetry-row" aria-label="GitHub highlights">
+          <div class="metric">
+            <span class="metric-val" id="metric-repos">7</span>
+            <span class="metric-lbl">Flagship OSS Repos</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val" id="metric-releases">4</span>
+            <span class="metric-lbl">macOS v1.0 Releases</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val" id="metric-stars">100%</span>
+            <span class="metric-lbl">Local &amp; Open Source</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Terminal Card -->
+      <div class="terminal-window" aria-label="Interactive developer terminal">
+        <div class="terminal-bar">
+          <div class="lights" aria-hidden="true">
+            <span class="l-red"></span>
+            <span class="l-yellow"></span>
+            <span class="l-green"></span>
+          </div>
+          <span class="terminal-title">edgar@kryzentop — zsh</span>
+          <span class="terminal-arch">arm64</span>
+        </div>
+
+        <div class="terminal-body" id="terminal-output">
+          <div class="term-line"><span class="t-arrow">❯</span> <span class="t-cmd">neofetch --short</span></div>
+          <pre class="term-neofetch"><span class="t-blue">edgar</span><span class="t-muted">@</span><span class="t-purple">kryzentop</span>
+<span class="t-muted">──────────────────────────────</span>
+<span class="t-blue">OS</span>       <span class="t-muted">:</span> macOS (Apple Silicon)
+<span class="t-blue">Apple</span>    <span class="t-muted">:</span> Swift 6 · SwiftUI · AppKit · Core Audio
+<span class="t-blue">Web</span>      <span class="t-muted">:</span> TypeScript · React · Next.js · Node.js
+<span class="t-blue">AI/Tools</span> <span class="t-muted">:</span> Python · Vision OCR · Ollama · Docker
+<span class="t-purple">Shipping</span> <span class="t-muted">:</span> <span class="t-orange">DynamicIsland</span> · WhisperKey · AirBridge</pre>
+          <div class="term-hint">Try typing <code>help</code>, <code>ls</code>, <code>stack</code>, or <code>open dynamicisland</code> below:</div>
+        </div>
+
+        <form class="terminal-input-row" id="terminal-form" autocomplete="off">
+          <label for="terminal-input" class="t-arrow" aria-label="Terminal command">❯</label>
+          <input id="terminal-input" type="text" placeholder="help" spellcheck="false" />
+        </form>
+
+        <div class="terminal-chips">
+          <button type="button" data-cmd="ls">ls</button>
+          <button type="button" data-cmd="whoami">whoami</button>
+          <button type="button" data-cmd="stack">stack</button>
+          <button type="button" data-cmd="releases">releases</button>
+          <button type="button" data-cmd="clear">clear</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">❯ ./featured-projects</p>
+          <h2>Open-Source Software</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" type="button">All <span>7</span></button>
+          <button class="filter-btn" data-filter="macos" type="button">macOS / Swift <span>4</span></button>
+          <button class="filter-btn" data-filter="fullstack" type="button">Full-Stack <span>2</span></button>
+          <button class="filter-btn" data-filter="ai-cli" type="button">AI &amp; CLI <span>3</span></button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- Stack -->
+    <section id="stack" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">❯ cat stack.yml</p>
+          <h2>Core Stack &amp; Craft</h2>
+        </div>
+      </div>
+
+      <div class="stack-grid">
+        <article class="stack-card">
+          <div class="stack-tag accent-orange">apple_platforms</div>
+          <h3>Native macOS &amp; Systems</h3>
+          <p>Lightweight menu-bar apps, Core Audio FFT DSP, Apple Vision OCR, Network.framework servers &amp; zero-Xcode Swift&nbsp;6 builds.</p>
+          <div class="pill-list">
+            <span>Swift 6</span><span>SwiftUI</span><span>AppKit</span><span>Objective-C</span><span>Core Audio</span><span>Vision</span>
+          </div>
+        </article>
+
+        <article class="stack-card">
+          <div class="stack-tag accent-blue">frontend_web</div>
+          <h3>Modern Web Interfaces</h3>
+          <p>Responsive dashboards, Web Crypto E2EE clients, real-time SVG telemetry charts, and crisp accessible UI.</p>
+          <div class="pill-list">
+            <span>TypeScript</span><span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Web Crypto</span><span>HTML/CSS</span>
+          </div>
+        </article>
+
+        <article class="stack-card">
+          <div class="stack-tag accent-green">backend_infra</div>
+          <h3>APIs, Crypto &amp; Self-Hosting</h3>
+          <p>Zero-dependency Node.js servers, atomic SQLite/JSON persistence, AES-256-GCM encryption, webhooks &amp; Docker packaging.</p>
+          <div class="pill-list">
+            <span>Node.js</span><span>REST APIs</span><span>SQLite FTS5</span><span>PostgreSQL</span><span>Docker</span><span>GitHub Actions</span>
+          </div>
+        </article>
+
+        <article class="stack-card">
+          <div class="stack-tag accent-purple">ai_automation</div>
+          <h3>Local AI &amp; Dev Tooling</h3>
+          <p>Privacy-first on-device speech, local Ollama RAG pipelines, hybrid BM25/TF-IDF search, and automated Git security CLIs.</p>
+          <div class="pill-list">
+            <span>Python</span><span>Ollama</span><span>whisper.cpp</span><span>RAG</span><span>Secret Scanning</span><span>CLI</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-inner">
+      <code>$ exit 0  //  Edgar (Kryzentop) · Built with zero dependencies</code>
+      <div class="footer-links">
+        <a href="https://github.com/Kryzentop" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://github.com/Kryzentop?tab=repositories" target="_blank" rel="noreferrer">Repositories</a>
+        <a href="https://github.com/Kryzentop/DynamicIsland/releases/latest" target="_blank" rel="noreferrer">Releases</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
