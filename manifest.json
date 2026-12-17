@@ -1,0 +1,8 @@
+{
+  "name": "Edgar (Kryzentop) — Developer Workbench",
+  "short_name": "Kryzentop",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070a10",
+  "theme_color": "#070a10"
+}
