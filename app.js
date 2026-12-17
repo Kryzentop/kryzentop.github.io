@@ -4,7 +4,7 @@ const PROJECTS = [
     file: "DynamicIsland.swift",
     categories: ["macos"],
     featured: true,
-    badge: "509 KB · v1.0.0",
+    badge: "639 KB · v2.0.0",
     banner: "./assets/DynamicIsland-social-preview.png",
     description:
       "Native Dynamic Island for notched MacBooks in pure Swift — real-time Core Audio FFT equalizer, Liquid Glass lock-screen player, volume/brightness HUD, AirDrop file shelf & AirPods popup.",
@@ -76,7 +76,7 @@ const PROJECTS = [
     stack: ["Python", "SQLite FTS5", "Apple Vision", "Ollama RAG", "Zero Deps"],
     repoUrl: "https://github.com/Kryzentop/ScreenMind",
     releaseUrl: null,
-    installCmd: "git clone https://github.com/Kryzentop/ScreenMind.git && cd ScreenMind && python3 -m screenmind --help",
+    installCmd: "brew install Kryzentop/tap/screenmind",
   },
   {
     name: "ShipCLI",
@@ -89,7 +89,7 @@ const PROJECTS = [
     stack: ["TypeScript", "Node.js", "Git", "Security Scanner", "CLI"],
     repoUrl: "https://github.com/Kryzentop/ShipCLI",
     releaseUrl: null,
-    installCmd: "git clone https://github.com/Kryzentop/ShipCLI.git && cd ShipCLI && npm ci && npm run build",
+    installCmd: "brew install Kryzentop/tap/shipcli",
   },
 ];
 
